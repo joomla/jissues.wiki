@@ -18,7 +18,7 @@
 	<li>Research</li>
 </ul>
 
-<p>How long will the next time you write [www.masterpapers.com](https://www.masterpapers.com/) the history assignment? Every academic year, individuals receive different kinds of paperwork. Such documents have various deadlines for submission. You can avoid sending them past the due dates by checking when you have relevant information to provide in the history assignment.</p>
+<p>How long will the next time you write `<a href="https://www.masterpapers.com/" rel="ugc">www.masterpapers.com</a>` the history assignment? Every academic year, individuals receive different kinds of paperwork. Such documents have various deadlines for submission. You can avoid sending them past the due dates by checking when you have relevant information to provide in the history assignment.</p>
 
 <p>Now, how will you ensure that you submit a quality history homework assignment?</p>
 
