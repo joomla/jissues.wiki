@@ -1,6 +1,6 @@
 `<h1>Why Students Struggle With History Homework Assignments</h1>
 
-<p>Has your teacher assigned a history project [www.masterpapers.com](https://www.masterpapers.com/) for you to handle it? Often, scholars fail to submit proper reports, and they get lower scores in such tasks. It is always good to ask for help whenever you get stuck in handling a history homework assignment.</p>
+<p>Has your teacher assigned a history project  for you to handle it? Often, scholars fail to submit proper reports, and they get lower scores in such tasks. It is always good to ask for help whenever you get stuck in handling a history homework assignment.</p>
 
 <h2>Tips for Managing a History Assignment</h2>
 
@@ -12,13 +12,13 @@
 
 <p>Your tutor will determine the type of info to include in the history homework assignment. Ensure that he/ she gives directions on what to indicate in the report.</p>
 
-<p>Another trick for developing a fascinating story is by knowing the aim of the research. What is the objective of doing the study? Is it to convince the audience that the thing is valid? Remember, the theme of our paper is to persuade the readers to agree with us. As such, you should be ready with facts to prove the purpose of your writing.</p>
+<p>Another trick for developing a fascinating story  is by knowing the aim of the research. What is the objective of doing the study? Is it to convince the audience that the thing is valid? Remember, the theme of our paper is to persuade the readers to agree with us. As such, you should be ready with facts to prove the purpose of your writing.</p>
 
 <ul>
 	<li>Research</li>
 </ul>
 
-<p>How long will the next time you write the history assignment? Every academic year, individuals receive different kinds of paperwork. Such documents have various deadlines for submission. You can avoid sending them past the due dates by checking when you have relevant information to provide in the history assignment.</p>
+<p>How long will the next time you write [www.masterpapers.com](https://www.masterpapers.com/) the history assignment? Every academic year, individuals receive different kinds of paperwork. Such documents have various deadlines for submission. You can avoid sending them past the due dates by checking when you have relevant information to provide in the history assignment.</p>
 
 <p>Now, how will you ensure that you submit a quality history homework assignment?</p>
 
